@@ -17,8 +17,9 @@ The GWT module has been expanded on to provide a wider variety of options for us
 - GwtMaterialDesignDebug # Same as above but will load non-minified js and Source URL included for Chrome debugging
 - GwtMaterialWithJQuery # Standard use with all resources and will also include loading jQuery
 - GwtMaterialWithJQueryDebug # Same as but will load non-minified js and Source URL included for Chrome debugging
-- GwtMaterialDesignBasic # Use without materialize.css file (but will not load jQuery for you).
-- GwtMaterialBasicWithJQuery # Same as above but will also include loading jQuery
+- GwtMaterialDesignBasic # Use without materialize.css/overridecss.css file (but will not load jQuery for you).
+- GwtMaterialDesignBasicDebug.gwt.xml # Same as above but with non-minified js and Source URL included for Chrome 
+- GwtMaterialBasicWithJQuery # Use without materialize.css/overridecss.css file and will also include loading jQuery
 - GwtMaterialBasicWithJQueryDebug # Same as above but with non-minified js and Source URL included for Chrome debugging.
 ```
 
@@ -54,4 +55,4 @@ One of the most breaking changes will be the new Enums used to define certain pr
 For example: `MaterialIcon#setIcon(String)` is now `MaterialIcon#setIconType(IconType)`, modern IDE should make this easy to update.
 
 ### Component Changes
-TODO
+You can see how all the components operate now in the official 1.4 [demo](http://gwtmaterialdesign.github.io/gwt-material-demo)
