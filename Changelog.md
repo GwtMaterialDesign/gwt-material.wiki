@@ -1,53 +1,50 @@
-<h3>Upcoming Version 1.3.4</h3>
+<h3>Version 1.4.0</h3>
 <ul>
- <li><a href="http://gwt-material-demo.herokuapp.com/#datagrid" >DataGrid : Material Image Cell</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#datagrid" >DataGrid : Pager (on Going) </a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#chips" >Material Chips</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#autocompletes" >Material Autocomplete</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#errors" >Material form error message</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#dialogs" >Parameter on Modals (autoHideEnabled)</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!datagrid" >DataGrid : Material Image Cell</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!datagrid" >DataGrid : Pager (on Going) </a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!chips" >Material Chips</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!autocompletes" >Material Autocomplete</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!errors" >Material form error message</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!dialogs" >Parameter on Modals (autoHideEnabled)</a></li>
  <li><a href="#">Transition : SHOW_GRID and HIDE_GRID</a></li>
  <li>Fixed Button setDisabled </li>
  <li>Fixed Datepicker inside modal </li>
- <li>MaterialDropdown : Code modification</li>
- <li>Material NavBar : Fixed and Extended Types</li>
- <li>Material SideNav : Float (Permanent) or Card (Permanent) </li>
- <li>Material SideNav : Open (Permanent) or Close (Persistent) </li>
- <li>Material SideNav : Clip (Permanent) </li>
- <li>Material SideNav : Mini Variant (Persistent) </li>
- <li>MaterialNavBar : Dropdown Menu</li>
+ <li>Code Modification with all components</li>
+ <li>Added types for Material SideNav and Material NavBar</li>
+ <li>Added Enum constants for better usage of types on each material components</li>
+ <li>New Showcase Site (1.4 release) hosted <a href="http://gwtmaterialdesign.github.io/gwt-material-demo"> here </a>
 </ul>
 
 <h3>Version 1.3.3</h3>
 <ul>
- <li><a href="http://gwt-material-demo.herokuapp.com/#dialogs" >Toast with Action and Toast with Rounded Style </a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!dialogs" >Toast with Action and Toast with Rounded Style </a></li>
  <li><a href="https://www.bountysource.com/teams/gwtmaterialdesign" >BountySource </a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#charts" >Material Charts v1 </a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#media" >Image Slider / Full Screen  </a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!charts" >Material Charts v1 </a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!media" >Image Slider / Full Screen  </a></li>
  <li>Fixed the Sidebar Waves on Collapsible Items</li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#forms" >Date Picker Selection Type -> Month Day, Month Day Year, Year, Day </a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#forms">Material Listbox Change Handler Solved</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#loaders">Material Nav Bar Progress Loader</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#showcase">Material Splash Screen</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#datagrid">Material Datagrid v1 Implementation with MaterialCheckboxCell and MaterialButtonCell</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#forms">Material CheckBox Styles (Filled in)</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#forms">Material Radio Button Styles (With GAP)</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#tabs">Material Tabs setTabIndex(index) method</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#templates">Material Design Templates</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!forms" >Date Picker Selection Type -> Month Day, Month Day Year, Year, Day </a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!forms">Material Listbox Change Handler Solved</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!loaders">Material Nav Bar Progress Loader</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!showcase">Material Splash Screen</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!datagrid">Material Datagrid v1 Implementation with MaterialCheckboxCell and MaterialButtonCell</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!forms">Material CheckBox Styles (Filled in)</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!forms">Material Radio Button Styles (With GAP)</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!tabs">Material Tabs setTabIndex(index) method</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!templates">Material Design Templates</a></li>
 </ul>
 
 <h3>Version 1.3.2</h3>
 <ul>
- <li><a href="http://gwt-material-demo.herokuapp.com/#theme" >GWT Material Themes</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#shadow">Shadow DOM on Material Panels, Columns, Rows</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#helper">Helpers (Alignment, Hiding Content, Formatting esp. Text Truncation)</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#table">Tables (Bordered Table, Striped Table, Hoverable Table, Centered Table, Responsive Table)</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!theme" >GWT Material Themes</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!shadow">Shadow DOM on Material Panels, Columns, Rows</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!helper">Helpers (Alignment, Hiding Content, Formatting esp. Text Truncation)</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!table">Tables (Bordered Table, Striped Table, Hoverable Table, Centered Table, Responsive Table)</a></li>
  <li>Updated the Getting Started Page of showcase site to add Starter Template Sample (UI Binder Code) <a href="http://gwt-material-starter.appspot.com">Demo(Google Inbox App)</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#dialogs">Material Window Dialog</a></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#icons">Material Icons</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!dialogs">Material Window Dialog</a></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!icons">Material Icons</a></li>
  <li>Sidebar supports Collapsible Submenus and multi declaration on any interface</li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#scrollspy">Scroll Spy</li></li>
- <li><a href="http://gwt-material-demo.herokuapp.com/#badges">Material Badge Update</li></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!scrollspy">Scroll Spy</li></li>
+ <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!badges">Material Badge Update</li></li>
 </ul>
 <h3>Version 1.3.1</h3>
 <ul>
