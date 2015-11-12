@@ -12,7 +12,9 @@
  <li>Code Modification with all components</li>
  <li>Added types for Material SideNav and Material NavBar</li>
  <li>Added Enum constants for better usage of types on each material components</li>
- <li>New Showcase Site (1.4 release) hosted <a href="http://gwtmaterialdesign.github.io/gwt-material-demo"> here </a>
+ <li>New Showcase Site (1.4 release) hosted <a href="http://gwtmaterialdesign.github.io/gwt-material-demo"> here 
+ <li>Icon assets</li>
+</a>
 </ul>
 
 <h3>Version 1.3.3</h3>
