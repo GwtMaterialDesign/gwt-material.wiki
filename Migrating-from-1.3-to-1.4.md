@@ -18,7 +18,7 @@ The GWT module has been expanded on to provide a wider variety of options for us
 - GwtMaterialWithJQuery # Standard use with all resources and will also include loading jQuery
 - GwtMaterialWithJQueryDebug # Same as but will load non-minified js and Source URL included for Chrome debugging
 - GwtMaterialDesignBasic # Use without materialize.css/overridecss.css file (but will not load jQuery for you).
-- GwtMaterialDesignBasicDebug.gwt.xml # Same as above but with non-minified js and Source URL included for Chrome 
+- GwtMaterialDesignBasicDebug # Same as above but with non-minified js and Source URL included for Chrome 
 - GwtMaterialBasicWithJQuery # Use without materialize.css/overridecss.css file and will also include loading jQuery
 - GwtMaterialBasicWithJQueryDebug # Same as above but with non-minified js and Source URL included for Chrome debugging.
 ```
