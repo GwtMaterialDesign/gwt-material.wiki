@@ -55,4 +55,4 @@ One of the most breaking changes will be the new Enums used to define certain pr
 For example: `MaterialIcon#setIcon(String)` is now `MaterialIcon#setIconType(IconType)`, modern IDE should make this easy to update.
 
 ### Component Changes
-You can see how all the components operate now in the official 1.4 [demo](http://gwtmaterialdesign.github.io/gwt-material-demo)
+You can see how all the components operate now in the official 1.4 [demo](http://gwtmaterialdesign.github.io/gwt-material-demo). It provides detailed examples of each component and how they are now implemented.
