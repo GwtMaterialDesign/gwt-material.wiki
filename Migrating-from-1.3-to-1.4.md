@@ -61,8 +61,7 @@ One of the most breaking changes will be the new Enums used to define certain pr
 
 For example: `MaterialIcon#setIcon(String)` is now `MaterialIcon#setIconType(IconType)`, modern IDE should make this easy to update.
 
+In 1.4 release, We changed the declaration of icons from `<m:MaterialIcon icon="mdi-action-stars" />` to `<m:MaterialIcon iconType="STARS" />`. We have included 740 Material Design Icons courtesy of <a href="https://www.google.com/design/icons/">Google</a>.
+
 ### Component Changes
 You can see how all the components operate now in the official 1.4 [demo](http://gwtmaterialdesign.github.io/gwt-material-demo) documentation. It provides detailed examples of each component and how they are now implemented.
-
-## Icon Assets
-In 1.4 release, We changed the declaration of icons from `<m:MaterialIcon icon="mdi-action-stars" />` to `<m:MaterialIcon iconType="STARS" />` .We have included 740 Material Design Icons courtesy of <a href="https://www.google.com/design/icons/">Google</a>. 
