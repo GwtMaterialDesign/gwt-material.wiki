@@ -64,14 +64,14 @@ import ...
 
 Some examples of class naming:
 ```
-Good	Bad
+Good	        Bad
 XmlHttpRequest	XMLHTTPRequest
 getCustomerId	getCustomerID
 ```
 This style rule also applies when an acronym or abbreviation is the entire name:
 
 ```
-Good	Bad
+Good	    Bad
 class Html	class HTML
 String url;	String URL;
 long id;	long ID;
