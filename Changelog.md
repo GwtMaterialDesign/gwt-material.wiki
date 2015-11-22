@@ -1,3 +1,8 @@
+<h3>Upcoming Version 1.4.1</h3>
+<ul>
+<li><a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.4.1">1.4 Bug fixes</a></li>
+</ul>
+
 <h3>Version 1.4.0</h3>
 <ul>
  <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!datagrid" >DataGrid : Material Image Cell</a></li>
