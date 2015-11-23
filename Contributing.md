@@ -16,7 +16,7 @@ For the record, we know that coding style is often a controversial topic. We ack
 
 ## Indentation
 
-We use 2-space indents for blocks. No tabs at all, anywhere.
+We use 4-space indents for blocks. No tabs at all, anywhere.
 
 We use 4-space indents after line wraps, including function calls and assignments. For example, this is correct (4 spaces after the newline):
 ```
