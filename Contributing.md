@@ -78,3 +78,19 @@ long id;	long ID;
 ```
 
 TODO - complete this
+
+## Updating your Fork
+First make sure you have an upstream remote:
+```
+git remote add https://github.com/GwtMaterialDesign/gwt-material.git upstream
+```
+
+Next, fetch from the upstream remote:
+```
+git fetch upstream
+```
+
+Then when changes are made to the official repository, make this call:
+```
+git pull --rebase upstream master # Note that this pulls from master branch (can be changed)
+```
