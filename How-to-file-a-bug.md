@@ -1,5 +1,5 @@
 #How to file a bug
-1. Go to our issue tracker page on <a href=https://github.com/GwtMaterialDesign/gwt-material/issues">Github.</a>
+1. Go to our issue tracker page on <a href="https://github.com/GwtMaterialDesign/gwt-material/issues">Github.</a>
 2. Search for existing issues using search field at the top  of the page. (If the issue exist please dont replicate it, instead just subscribe with that issue).
 3. File a new issue including technical info listed below.
 4. Thanks a ton for helping gwt-material higher quality.
