@@ -9,7 +9,7 @@
 <li> <b> Descriptive Title </b> - use keywords so others can find your bug (avoid duplicates as stated above). </li>
 <li> <b> Steps </b> - to triggger the problem that are specific, and repeatable. </li>
 <li> <b> What happens </b> - when you follow the steps, and what you expected to happen instead. Include the exact text or any error messages. </li>
-<li> <b> Image Screenshot </b> - In order to visualize the issue clearer you can submit a screenshot or animated gif (You can download the software we are using here <a href="https://screentogif.codeplex.com/"> ScreenToGIF </a>). </li>
+<li> <b> Image Screenshot </b> - In order to visualize the issue clearer you can submit a screenshot or animated gif (You can download the software we are using here <a href="https://screentogif.codeplex.com/" target="_blank"> ScreenToGIF </a>). </li>
 <li> <b> Code Snippets </b> - Please provide a code snippet of your code that causes the bug for later review of reproductivity of the bug. </li>
 <li> <b> Did this work in a previous version? </b> - If so, also provide the version that it worked in. </li>
 <li> <b> Browsers and OS </b> - please indicate also, where the bug is occuring on each browser and os. </li>
@@ -31,5 +31,5 @@
 Yes please! But first...
 <ul>
 <li> Make sure no one else is already working on it, if the bug has a milestone assigned or is tagged 'ready', then it's already under way. Otherwise, post a comment on the bug to let others know you're starting to work on it. </li>
-<li> Read the <a href="https://github.com/GwtMaterialDesign/gwt-material/wiki/Contributing">guidelines for contributing code, pull request guidelines and coding conventions.</a> </li>
+<li> Read the <a href="https://github.com/GwtMaterialDesign/gwt-material/wiki/Contributing" target="_blank">guidelines for contributing code, pull request guidelines and coding conventions.</a> </li>
 </ul>
