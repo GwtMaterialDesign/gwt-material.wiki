@@ -1,7 +1,14 @@
 <h3>Version 1.4.1</h3>
 <ul>
-<li><a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.4.1">1.4 Bug fixes</a></li>
+<li>Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.4.1">Fixes</a> of version 1.4.0</li>
+<li>MaterialSearch improvements</li>
+<li>Material Listbox refactored</li>
+<li>MaterialNumberBox (Integer, Float, Decimal)</li> 
+<li>New Google Icon set</li>
+<li>Tabs support for icons</li>
 </ul>
+
+
 
 <h3>Version 1.4.0</h3>
 <ul>
