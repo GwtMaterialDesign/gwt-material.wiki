@@ -1,3 +1,28 @@
+<h3>Version 1.5.0</h3>
+<ul>
+<li>Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5">fixes</a></li>
+<li>Added more themes on gwt-material-themes</li>
+<li>Added <a href="https://github.com/GwtMaterialDesign/gwt-material-addins/">gwt-material-addins</a>
+<ul>
+<li>Autcomplete</li>
+<li>Bubble</li>
+<li>Cutouts</li>
+<li>Dnd</li>
+<li>Icon Morph</li>
+<li>Masonry</li>
+<li>Menubar</li>
+<li>Path Animator</li>
+<li>Scrollfire</li>
+<li>Steppers</li>
+<li>Subheaders</li>
+<li>Swipeable</li>
+<li>Time Pickers</li>
+<li>Tree View</li>
+<li>Waterfall</li>
+<li>Window</li>
+</ul></li>
+</ul>
+
 <h3>Version 1.4.1</h3>
 <ul>
 <li>Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.4.1">Fixes</a> of version 1.4.0</li>
