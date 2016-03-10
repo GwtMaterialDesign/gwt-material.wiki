@@ -2,6 +2,8 @@
 <ul>
 <li>Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5">fixes</a></li>
 <li>Added more themes on gwt-material-themes</li>
+<li> Refactoring of Checkbox </li>
+<li> Installed Material Icons 2.2.0 </li>
 <li>Added <a href="https://github.com/GwtMaterialDesign/gwt-material-addins/">gwt-material-addins</a>
 <ul>
 <li>Autcomplete</li>
@@ -21,6 +23,12 @@
 <li>Waterfall</li>
 <li>Window</li>
 </ul></li>
+<li> gwt-material-patterns </li>
+<ul>
+<li><a target="_blank" href="http://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#google_plus">Pattern #1 (GPlus) </a> </li>
+<li><a target="_blank" href="http://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#google_contacts">Pattern #2 (Contacts) </a> </li>
+<li><a target="_blank" href="http://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#google_drive">Pattern #3 (GDrive)</a></li>
+</ul>
 </ul>
 
 <h3>Version 1.4.1</h3>
