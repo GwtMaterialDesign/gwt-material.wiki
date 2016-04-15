@@ -1,35 +1,28 @@
 <h3>Version 1.5.0</h3>
-<ul>
-<li>Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5">fixes</a></li>
-<li>Added more themes on gwt-material-themes</li>
-<li> Refactoring of Checkbox </li>
-<li> Installed Material Icons 2.2.0 </li>
-<li>Added <a href="https://github.com/GwtMaterialDesign/gwt-material-addins/">gwt-material-addins</a>
-<ul>
-<li>Autcomplete</li>
-<li>Bubble</li>
-<li>Cutouts</li>
-<li>Dnd</li>
-<li>Icon Morph</li>
-<li>Masonry</li>
-<li>Menubar</li>
-<li>Path Animator</li>
-<li>Scrollfire</li>
-<li>Steppers</li>
-<li>Subheaders</li>
-<li>Swipeable</li>
-<li>Time Pickers</li>
-<li>Tree View</li>
-<li>Waterfall</li>
-<li>Window</li>
-</ul></li>
-<li> gwt-material-patterns </li>
-<ul>
-<li><a target="_blank" href="http://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#google_plus">Pattern #1 (GPlus) </a> </li>
-<li><a target="_blank" href="http://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#google_contacts">Pattern #2 (Contacts) </a> </li>
-<li><a target="_blank" href="http://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#google_drive">Pattern #3 (GDrive)</a></li>
-</ul>
-</ul>
+- Bug [fixes](https://github.com/GwtMaterialDesign/gwt-material/issues?page=1&q=is%3Aissue+is%3Aclosed+milestone%3A1.5)
+- Refactoring of Checkbox
+- Installed Material Icons 2.2.0
+- Added IconType Generator Helper Class to generate icons. (Thanks to Gilberto)
+- Added Breadcrumb
+- MaterialDatePicker now implements HasValue<Date>
+- Refactor MaterialListbox 
+- Fixed: IndexOutOfBoundsException in MaterialCollapsibleBody
+- Fix number boxs editor bugs
+- Fix enable/disable bugs 
+- MaterialSideNav and MaterialWeather bug fixes
+- Removed Autocomplete, SideProfile from the widget list and migrated to gwt-material-addins
+- Added capability for Tab Component to use Material Icons + Link
+- Collapsible : Supports Secondary Icons into Collapsible Headers.
+- Added Core Animation Components with the use of AnimateCSS
+- Material Chip : Add support for Letter Avatars
+- MaterialTab: tabs with long texts and icons aren't centralized
+- Added Date Limit on Material DatePicker component.
+- Added Overflow setter on MaterialWidget to avoid declaration on css.
+- Added layoutPosition , left, right, top, bottom setters on Material Widget
+- Added circular badge
+- Changed all references to Style.Display to use the material enum 
+- Added truncate mixin to add ellipsis when the text is very long.
+- Use 2.7.0 CheckBox code.
 
 <h3>Version 1.4.1</h3>
 <ul>
