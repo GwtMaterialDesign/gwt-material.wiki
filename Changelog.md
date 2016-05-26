@@ -1,6 +1,12 @@
 <h3>Version 1.5.1</h3>
-- Bug Fixes
+- Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.1">Fixes</a>
 - Collapsible - Changed ACCORDION -> FLAT
+- Sidenav - Types are changed to
+  - FIXED (Recently OPEN)
+  - PUSH (Recently CLOSE)
+  - CARD
+  - MINI
+  - Remove CLIP AND FLOAT types because it can be done using the FIXED type.
 
 <h3>Version 1.5.0</h3>
 - Bug [fixes](https://github.com/GwtMaterialDesign/gwt-material/issues?page=1&q=is%3Aissue+is%3Aclosed+milestone%3A1.5)
