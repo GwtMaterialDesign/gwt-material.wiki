@@ -1,3 +1,7 @@
+<h3>Version 1.5.1</h3>
+- Bug Fixes
+- Collapsible - Changed ACCORDION -> FLAT
+
 <h3>Version 1.5.0</h3>
 - Bug [fixes](https://github.com/GwtMaterialDesign/gwt-material/issues?page=1&q=is%3Aissue+is%3Aclosed+milestone%3A1.5)
 - Refactoring of Checkbox
