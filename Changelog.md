@@ -1,5 +1,7 @@
 <h3>Version 1.5.1</h3>
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.1">Fixes</a>
+- Fixed Major bug on Safari and IOS Devices
+- Dropdown - Create setter/getter
 - Collapsible - Changed ACCORDION -> FLAT
 - Sidenav - Types are changed to
   - FIXED (Recently OPEN)
