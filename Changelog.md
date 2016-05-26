@@ -3,12 +3,17 @@
 - Fixed Major bug on Safari and IOS Devices
 - Dropdown - Create setter/getter
 - Collapsible - Changed ACCORDION -> FLAT
-- Sidenav - Types are changed to
-  - FIXED (Recently OPEN)
-  - PUSH (Recently CLOSE)
-  - CARD
-  - MINI
-  - Remove CLIP AND FLOAT types because it can be done using the FIXED type.
+- Sidenav 
+  - Types are changed to
+    - FIXED (Recently OPEN)
+    - PUSH (Recently CLOSE)
+    - CARD
+    - MINI
+    - Remove CLIP AND FLOAT types because it can be done using the FIXED type.
+  - Features added 
+    - ```java alwaysShowActivator(boolean) ``` - Disable / Enable the hiding of your activator element.
+    - ```java allowBodyScroll(boolean) ``` - Allow the body to maintain its scroll capability while the menu is visible.
+    - ```java setShowOnAttach(boolean) ``` - Show the menu upon attachment, this isn't always required.
 
 <h3>Version 1.5.0</h3>
 - Bug [fixes](https://github.com/GwtMaterialDesign/gwt-material/issues?page=1&q=is%3Aissue+is%3Aclosed+milestone%3A1.5)
