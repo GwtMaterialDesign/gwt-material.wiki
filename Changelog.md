@@ -1,9 +1,20 @@
 <h3>Version 1.5.1</h3>
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.1">Fixes</a>
 - Fixed Major bug on Safari and IOS Devices
-- Dropdown - Create setter/getter
-- Collapsible - Changed ACCORDION -> FLAT
-- Sidenav 
+- Change JS injection strategy resolving addin loading issues.
+- MaterialWidget 
+  - Added ``` setInitialClasses(String... class) ``` for errai support.
+  - Added Feature Sytem which allows for some complex base features for certain widgets (Material Collapsible).
+- MaterialIcon 
+  - Added ``` getIconSize() ``` method 
+  - Added ``` getPixelSize() ``` method for IconSize
+  - Update to use google fonts MaterialIcons-Regular.woff.
+- MaterialDropdown - Create setter/getter
+- MaterialListbox -  Added Option with String value as constructor for ease of use. 
+- Collapsible 
+  - Changed ACCORDION -> FLAT
+  - Fixed the ``` active ``` configuration
+- MaterialSidenav 
   - Types are changed to
     - FIXED (Recently OPEN)
     - PUSH (Recently CLOSE)
@@ -14,6 +25,7 @@
     - ```alwaysShowActivator(boolean) ``` - Disable / Enable the hiding of your activator element.
     - ```allowBodyScroll(boolean) ``` - Allow the body to maintain its scroll capability while the menu is visible.
     - ```setShowOnAttach(boolean) ``` - Show the menu upon attachment, this isn't always required.
+- Added BrowserStack as project's testing platform
 
 <h3>Version 1.5.0</h3>
 - Bug [fixes](https://github.com/GwtMaterialDesign/gwt-material/issues?page=1&q=is%3Aissue+is%3Aclosed+milestone%3A1.5)
