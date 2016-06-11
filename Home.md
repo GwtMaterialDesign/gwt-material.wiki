@@ -7,4 +7,4 @@ GWT Material is an open source project under Apache 2 License. The project aims 
 
 #### GWT Material #2 - Building Applications
 - On this tutorial, you will learn how to build the overall layout of gwt-material applications that includes the NavBar, Sidenav, Container and FAB (Floating Acton Button)
-[![IMAGE ALT TEXT HERE](https://i.ytimg.com/vi/sEVqfqDUOpE/hqdefault.jpg)](https://www.youtube.com/watch?v=e-XY4EGVIuc)
+[![IMAGE ALT TEXT HERE](https://i.ytimg.com/vi/XY4EGVIuc/hqdefault.jpg)](https://www.youtube.com/watch?v=e-XY4EGVIuc)
