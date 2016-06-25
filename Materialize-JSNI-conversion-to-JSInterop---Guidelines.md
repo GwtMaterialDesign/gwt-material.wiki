@@ -16,13 +16,15 @@ JsMaterialElement.toast(msg, lifeMillis, className, () -> {
 <b>Javascript</b>
 ```javascript
 function({
-  // some functions
+  // some methods
 });
 ```
 
 <b>JSInterop</b>
 ```java
-Functions.Func1<Thing> thing
+new Functions.Func() {
+   // Some methods
+};
 ```
 
 ### With JQuery selector to perform Materialize api
