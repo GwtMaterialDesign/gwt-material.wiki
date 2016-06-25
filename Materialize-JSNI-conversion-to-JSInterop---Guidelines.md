@@ -1,4 +1,4 @@
-# With Namespace
+### With Namespace
 <b> Javascript </b>
 ``` javascript 
 Materialize.toast("message", 3000, funct);
@@ -12,7 +12,7 @@ JsMaterialElement.toast(msg, lifeMillis, className, () -> {
 });
 ```
 
-# Defining Functions
+### Defining Functions
 <b>Javascript</b>
 ```javascript
 function({
@@ -25,7 +25,7 @@ function({
 Functions.Func1<Thing> thing
 ```
 
-# With JQuery selector to perform Materialize api
+### With JQuery selector to perform Materialize api
 <b>Javascript</b>
 ```javascript
 $(".collapsible").collapsible();
@@ -35,7 +35,7 @@ $(".collapsible").collapsible();
 $(".collapsible").collapsible();
 ```
 
-# With JS Configuration Object
+### With JS Configuration Object
 <b>Javascript</b>
 ```javascript
 options = {
