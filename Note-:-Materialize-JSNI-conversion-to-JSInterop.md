@@ -1,5 +1,5 @@
 ### Don't use static methods (Except if your using Namespaces like Toast component)
-<p>If you use static context to your method you will get ```(TypeError) : Cannot read property 'material' of undefined ```
+<p>If you use static context to your method you will get ```(TypeError) : Cannot read property 'material' of undefined ``` </p>
 <b>Javascript</b>
 ```javascript
 $(".mydropdown").dropdown();
