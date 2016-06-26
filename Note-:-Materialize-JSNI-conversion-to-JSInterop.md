@@ -78,3 +78,7 @@ public class JsDatePickerOptions {
 
 }
 ```
+
+## Source Reference
+<p> All source code for JSInterop integration to GMD is available and feel free to test it and submit PR. </p>
+<a text="JsMaterialElement" href="https://github.com/GwtMaterialDesign/gwt-material/blob/release_2.0/gwt-material/src/main/java/gwt/material/design/client/js/JsMaterialElement.java" target="_blank"/>
