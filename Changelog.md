@@ -1,3 +1,19 @@
+<h3>Version 1.5.2</h3>
+- Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.2">Fixes</a>
+- TextArea (Thanks to Bendol)
+ - Added configurable resizing rules ```setResizeRule(ResizeRule resizeRule)```.
+ - ResizeRule options ```  NONE, AUTO, FOCUS ```
+- NoResult Component
+ - Removed the predefined margin top
+- ListBox
+ - add ```reinitialize() ``` method.
+- Infinite Animation
+ - Added ```infinite``` and ```stopAnimation```
+- MaterialSideNav (Thanks to Bendol)
+ - Added ```insert()``` method.
+- Switch
+ - Added ```setOnLabel``` and ```setOffLabel``` for adding labels on switch component.
+
 <h3>Version 1.5.1</h3>
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.1">Fixes</a>
 - Fixed Major bug on Safari and IOS Devices
