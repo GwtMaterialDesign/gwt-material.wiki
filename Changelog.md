@@ -1,3 +1,7 @@
+<h3>Version 1.5.3</h3>
+- Emergency release for gwt-material 1.5.3 only 
+ - Fixed MaterialSwitch major bug
+
 <h3>Version 1.5.2</h3>
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.2">Fixes</a>
 - TextArea (Thanks to Bendol)
