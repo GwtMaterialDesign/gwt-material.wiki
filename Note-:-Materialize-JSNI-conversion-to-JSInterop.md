@@ -78,6 +78,23 @@ public class JsDatePickerOptions {
 
 }
 ```
+### With additional Js method
+<b>javascript</b>
+```javascript
+interact(target).draggable(options);
+```
+<b>JSInterop</b>
+```java
+@JsType(isNative = true, namespace = JsPackage.GLOBAL)
+public class JsDnd extends JQueryElement {
+
+    @JsMethod(namespace = JsPackage.GLOBAL)
+    public static native JsDnd interact(Element target);
+
+    @JsMethod
+    public native void draggable(JsDndOptions options);
+}
+```
 
 ## Source Reference
 <p> All source code for JSInterop integration to GMD is available and feel free to test it and submit PR. </p>
