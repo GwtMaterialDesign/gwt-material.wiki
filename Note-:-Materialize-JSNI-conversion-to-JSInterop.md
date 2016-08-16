@@ -95,6 +95,37 @@ public class JsDnd extends JQueryElement {
     public native void draggable(JsDndOptions options);
 }
 ```
+### Using native multidimensional array objects in JSinterop
+<b>javascript</b>
+```javascript
+   var toolbar = [
+      ["string", ["string", "string"],
+      ["string", ["string", "string"]
+   ];
+```
+<b>JSInterop</b>
+```java
+    Object[][] toolbar = new Object[][]{
+         new Object[] {"string", new Object[]{"string", "string"}},
+         new Object[] {"string", new Object[]{"string", "string"}}
+    };
+```
+
+### Native JS Constructor objects to JSInterop
+<b>javascript</b>
+```javascript
+$wnd.MyPlugin(element, options);
+```
+<b>JSInterop</b>
+```java
+@JsType(isNative = true, namespace = JsPackage.GLOBAL)
+public class MyPlugin {
+    public MyPlugin (Element element, Options options) {};
+}
+
+// Then we can call
+MyPlugin myPlugin = new MyPlugin(element, options);
+```
 
 ## Source Reference
 <p> All source code for JSInterop integration to GMD is available and feel free to test it and submit PR. </p>
