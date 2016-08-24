@@ -1,3 +1,25 @@
+<h3>Version 1.6.0</h3>
+- Bug [Fixes](https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.6.0)
+
+- Field validation (error handling and custom validators) (Thanks to @BenDol)
+- Global Store the attachHandler (Thanks to @BenDol)
+- MaterialListBox 
+	- added reinitialize method
+	- extended to MaterialListValueBox<T> as base class.
+- Animation - added infinite animation
+- MaterialDatePicker 
+	- support for 43 languages
+	- added reinitialize method
+- Refactor all private methods to protected to allow overriding the api.
+- MaterialSwitch
+	- added setOnLabel and setOffLabel
+- Added support for helper texts alongside error and success messages. (Thanks to @gilberto-torrezan )
+- MaterialValueBox 
+	- Fixed the autofill background color on chrome.
+- Fixed the height of Material Search
+- MaterialDatePicker and TimePicker
+	- Added icon support
+
 <h3>Version 1.5.3</h3>
 - Emergency release for gwt-material 1.5.3 only 
  - Fixed MaterialSwitch major bug
