@@ -44,7 +44,7 @@ new Functions.Func() {
 ```javascript
 $(".collapsible").collapsible();
 ```
-<b>JSInterop/b>
+<b>JSInterop</b>
 ```java
 $(".collapsible").collapsible();
 ```
@@ -125,6 +125,21 @@ public class MyPlugin {
 
 // Then we can call
 MyPlugin myPlugin = new MyPlugin(element, options);
+```
+
+### Native JS properties
+<b>javascript</b>
+```javascript
+navigator.appName;
+```
+<b>JSInterop<b/>
+```java
+@JsType(isNative = true, namespace = JsPackage.GLOBAL, name = "navigator")
+public class Navigator {
+    public static String appName;
+}
+// Calling
+Navigator.appName;
 ```
 
 ## Source Reference
