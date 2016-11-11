@@ -1,4 +1,7 @@
 <h3>Version 2.0-rc2</h3>
+
+> Thanks @BenDol and other contributors for making this 2.0-RC2 version.
+
 - Bug fixes for 2.0-rc1 [#493](https://github.com/GwtMaterialDesign/gwt-material/issues/493), [#492](https://github.com/GwtMaterialDesign/gwt-material/issues/492),  [#193](https://github.com/GwtMaterialDesign/gwt-material/issues/193), [#497](https://github.com/GwtMaterialDesign/gwt-material/issues/497), [#500](https://github.com/GwtMaterialDesign/gwt-material/issues/500), [#496](https://github.com/GwtMaterialDesign/gwt-material/issues/496), [#79](https://github.com/GwtMaterialDesign/gwt-material/issues/79)
 - DatePicker - Auto Close Feature 
 - Search - Added OpenEventHandler
@@ -8,8 +11,6 @@
 - MaterialPushpin - Clean up and Improvement
 - Security update on setText() -> Convert to SafeHtml to disable XSS attacks
 - Fixed - Color.fromStyleNames() return wrong css style name in EnumHelper class
-
-> Thanks @BenDol and other contributors for making this 2.0-RC2 version.
 
 <h3>Version 2.0-rc1</h3>
 <b> Enhancement and Code Improvement / Cleanup </b>
