@@ -9,6 +9,8 @@
 - Security update on setText() -> Convert to SafeHtml to disable XSS attacks
 - Fixed - Color.fromStyleNames() return wrong css style name in EnumHelper class
 
+> Thanks @BenDol and other contributors for making this 2.0-RC2 version.
+
 <h3>Version 2.0-rc1</h3>
 <b> Enhancement and Code Improvement / Cleanup </b>
 - JSInterop support
