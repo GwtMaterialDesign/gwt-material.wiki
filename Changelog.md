@@ -1,7 +1,7 @@
 <h3>Version 2.0-rc3</h3>
 - MaterialDatePicker 
   - fixed issue on stop() - validate if it's null.
-  - fixed https://github.com/GwtMaterialDesign/gwt-material/issues/505, https://github.com/GwtMaterialDesign/gwt-material/issues/508, https://github.com/GwtMaterialDesign/gwt-material/issues/510, https://github.com/GwtMaterialDesign/gwt-material/issues/491, https://github.com/GwtMaterialDesign/gwt-material/issues/513
+  - fixed [#505](https://github.com/GwtMaterialDesign/gwt-material/issues/505), [#508](https://github.com/GwtMaterialDesign/gwt-material/issues/508), [#510](https://github.com/GwtMaterialDesign/gwt-material/issues/510), [#491](https://github.com/GwtMaterialDesign/gwt-material/issues/491), [#513](https://github.com/GwtMaterialDesign/gwt-material/issues/513)
 - Supports Pushpin to be instantiated
 - Sidenav - Make showOnAttach true by default. (Thanks @BenDol)
 - MaterialWeather - Fixed background conflict with cards.
