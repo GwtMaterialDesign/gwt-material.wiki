@@ -2,18 +2,18 @@
 > Thanks @BenDol  and other contributors 
 
 - MaterialDatePicker 
-  - fixed issue on stop() - validate if it's null.
+  - fixed issue on ```stop()``` - validate if it's null.
   - fixed [#505](https://github.com/GwtMaterialDesign/gwt-material/issues/505), [#508](https://github.com/GwtMaterialDesign/gwt-material/issues/508), [#510](https://github.com/GwtMaterialDesign/gwt-material/issues/510), [#491](https://github.com/GwtMaterialDesign/gwt-material/issues/491), [#513](https://github.com/GwtMaterialDesign/gwt-material/issues/513)
 - Supports Pushpin to be instantiated
-- Sidenav - Make showOnAttach true by default.
+- Sidenav - Make ```showOnAttach``` true by default.
 - MaterialWeather - Fixed background conflict with cards.
-- Fix a setValue issue with MaterialRange.
+- Fix a ```setValue``` issue with MaterialRange.
 - Verify attach handler isn't already registered.
 - TextWidget
    - Label text and placeholder are suppose to be seperate. <br/>
    <img src="http://i.imgur.com/RwZAQXG.gif" /><br/>
 - MaterialAnimation
-   - Marked ``` MaterialAnimator ``` as Deprecated - Use MaterialAnimation for official GMD Animation class
+   - Marked ``` MaterialAnimator ``` as Deprecated - Use ```MaterialAnimation``` for official GMD Animation class
    - Added Getters and setters for animation properties
 - Added a base ``` TextWidget ```
 - Fix for the chrome autofill in all text fields.
