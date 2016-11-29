@@ -1,3 +1,22 @@
+<h3>Version 2.0-rc3</h3>
+- MaterialDatePicker 
+  - fixed issue on stop() - validate if it's null.
+  - fixed https://github.com/GwtMaterialDesign/gwt-material/issues/505, https://github.com/GwtMaterialDesign/gwt-material/issues/508, https://github.com/GwtMaterialDesign/gwt-material/issues/510, https://github.com/GwtMaterialDesign/gwt-material/issues/491, https://github.com/GwtMaterialDesign/gwt-material/issues/513
+- Supports Pushpin to be instantiated
+- Sidenav - Make showOnAttach true by default. (Thanks @BenDol)
+- MaterialWeather - Fixed background conflict with cards.
+- Fix a setValue issue with MaterialRange.
+- Verify attach handler isn't already registered.
+- TextWidget
+   - Label text and placeholder are suppose to be seperate. <br/>
+   <img src="http://i.imgur.com/RwZAQXG.gif" /><br/>
+- MaterialAnimation
+   - Marked ``` MaterialAnimator ``` as Deprecated - Use MaterialAnimation for official GMD Animation class
+   - Added Getters and setters
+- Added a base text widget
+- Fix for the chrome autofill.
+- Major fixes with JQuery race loading (for addins particularly).
+
 <h3>Version 2.0-rc2</h3>
 
 > Thanks @BenDol and other contributors for making this 2.0-RC2 version.
