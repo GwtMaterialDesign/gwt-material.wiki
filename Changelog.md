@@ -1,3 +1,21 @@
+<h3>Version 2.0-rc4</h3>
+- MaterialSideNav
+   - Fixed overlay leaks when sidenav unloads.
+   - Fixed display issue with card type
+   - Fixed issue with fixed type disappears on window 
+- Material Tabs
+   - Added Selection Event to easily navigate the current tab item
+- MaterialColumn
+   - Fixed classname leaks on contructor
+- MaterialDatePicker
+   - Added setContainer(BODY/SELF) to specify the root container of the datepicker.
+- MaterialNavSection
+  - Added SelectionEvent to easily navigate the current nav link item
+- MaterialValueBox
+   - Added setActive(boolean) to set the label style active (Good for placeholder + label combination)
+- Fixed issues with Materialize loading multiple times.
+- Bug Fixes for #494, #523, #527, #528, #529, #534, #538, #539, #546, #552, #555, #556, #558, #563, #559, #568, #569, #557
+
 <h3>Version 2.0-rc3</h3>
 > Thanks @BenDol  and other contributors 
 
