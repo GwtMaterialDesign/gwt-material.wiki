@@ -1,4 +1,5 @@
 <h3>Version 2.0-rc4</h3>
+
 - MaterialSideNav
    - Fixed overlay leaks when sidenav unloads.
    - Fixed display issue with card type
