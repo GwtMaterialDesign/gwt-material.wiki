@@ -1,3 +1,89 @@
+<h3>Version 2.0-rc5</h3>
+
+#### Fixed Bugs
+- #629 , #627 , #624 , #620 , #619 , #617 , #610 , #607 , #595 , #594 
+- #591 , #588 , #586 , #583 , #579 , #574 , #532
+
+#### Transition Duration
+- Created `HasDelayTransition`, `HasDurationTransition `& `HasInOutDurationTransition `for configurable animation transition properties.
+- MaterialAnimation - Refactor `setDurationMillis() -`> `setDuration() ` and `setDelayMillis()` -> `setDelay()`  so that it will be uniform to other Component. (Provided documentation that the time suffix is milliseconds.).
+- `MaterialDropdown `/ `MaterialModal `/ `MaterialSideNav  `- implements the in/out duration properties.
+- Updated the animation tests and other component tests on duration transition.
+- Added `setTransition(TransitionConfig)` method on Base MaterialWidget to apply CSS3 transition easily.
+- Addins API Rework regarding Transition Duration - https://github.com/GwtMaterialDesign/gwt-material-addins/pull/219
+
+#### Add Links to Material Design Specification
+- Provides link for brief information about each component.
+- Updated the Demo showcase to have links also refered to Material Design Specification.
+
+<img src="http://i.imgur.com/kgPrNQc.gif" width="500px" />
+
+#### Added ```build()``` base method to MaterialWidget
+- A protected method to build the structure of any complex widget that can be overridden to perform a different behavior of this widget.
+
+#### Added ```initialize()``` base method to MaterialWidget
+- A protected method to initialize the component (JSInterop calls) to easily overridden when user wants to perform any other initialization.
+
+- [CheckList](https://docs.google.com/spreadsheets/d/1A5tbYgDsFaUe6fq0o9JccSRYWyRgVC1hWw5A-p-amSQ/edit?usp=sharing) - Spreadsheet for all the todo's and tests running on this API Change
+
+#### Getter for child widget
+- All children widgets of each complex component shall provide a getter for easy customization.
+
+#### App Blueprint
+<img src="http://i.imgur.com/pHyxYDn.gif" />
+
+#### Version update (Other projects)
+- [GMDTable](https://github.com/GwtMaterialDesign/gwt-material-table/tree/release_2.0)  &  [GMDJQuery](https://github.com/GwtMaterialDesign/gwt-material-jquery/tree/release_2.0)
+  - The recent SNAPSHOT was changed from 1.0-SNAPSHOT - 2.0-SNAPSHOT
+  - Next release would be 2.0-rc5.
+  - Reason : We will synchronize every GMD Projects to have a uniform versioning which is currently (For SNAPSHOT 2.0, and for next release 2.0-rc5)
+
+#### New Modules (GMD Addins & Table)
+- Added ```GwtMaterialAddinsBasic``` & ```GwtMaterialAddinsBasicDebug``` [Commit](https://github.com/GwtMaterialDesign/gwt-material-table/commit/09bd9212b7e2be1b390113a04db00e88f3bed686)
+- Added ```GwtMaterialTableBasic``` & ```GwtMaterialTableBasicDebug``` [Commit](https://github.com/GwtMaterialDesign/gwt-material-addins/commit/0a65026cce4fd9d3b698bf77263e148837b3cb1a)
+- All Basic modules will not import ```materializecss``` & ```overridecss```
+
+#### MaterialTabs
+- We provided a ```reinitialize()``` - recalculate the width of the Tab's indicator. [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#navbar_tab_push) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/tree/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/navbartabspush)
+- Workaround for #532 
+```java
+        sidenav.addOpenedHandler(event -> tab.reinitialize());
+        sidenav.addClosedHandler(event -> tab.reinitialize());
+```
+
+#### MaterialNavBar 2.0
+- [Documentation](http://gwtmaterialdesign.github.io/gwt-material-demo/snapshot/#navbar)
+ 
+Different Patterns:
+- MaterialNavBar (Default) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#navbar_default) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/navbardefault/DefaultNavBarView.ui.xml)
+- MaterialNavBar (Fixed) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#navbar_fixed) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/navbarfixed/FixedNavBarView.ui.xml)
+- MaterialNavBar (Tall) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#navbar_tall) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/navbartall/TallNavBarView.ui.xml)
+- MaterialNavBar (Extend) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#navbar_extend) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/navbarextend/ExtendNavBarView.ui.xml)
+- MaterialNavBar (Tabs) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#navbar_tab) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/navbartabs/TabNavBarView.ui.xml)
+- MaterialNavBarShrink - [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#navbar_shrink) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/navbarshrink/ShrinkNavBarView.ui.xml)
+
+#### MaterialSideNav 2.0
+- [Documentation](http://gwtmaterialdesign.github.io/gwt-material-demo/snapshot/#sidenavs)
+- Add MaterialSideNavContent - new container component to separate it from any sidenav links. This can be a good container for Material Form components such as input fields and pickers. [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_content) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavcontent/SideNavContentView.ui.xml)
+
+Different Patterns:
+- MaterialSideNav [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_fixed) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavfixed/FixedSideNavView.ui.xml)
+    - behave as FIXED as Default type.
+- MaterialSideNavCard [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_card) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavcard/CardSideNavView.ui.xml)
+- MaterialSideNavMini [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_mini) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavmini/MiniSideNavView.ui.xml)
+    - added method ```setExpandable(boolean)``` - to enable expandable feature. [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_mini_expandable)
+    - added method ```setExpandOnClick(boolean)```
+
+- MaterialSideNavMini (Expandable) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_mini_expandable) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavminiexpand/MiniExpandSideNavView.ui.xml)
+- MaterialSideNavPush [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_push) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavpush/PushSideNavView.ui.xml)
+    - implements ```HasWithHeader``` - to enable `PUSH_WITH_HEADER ` [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_push_header)
+- MaterialSideNavPush (with Header) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_push_header) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/tree/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavpushheader)
+- MaterialSideNavDrawer (Formerly named as OVERLAY) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_drawer) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavdrawer/DrawerSideNavView.ui.xml)
+    - implements `HasWithHeader `- to enable `DRAWER_WITH_HEADER` 
+- MaterialSideNavDrawer with Header (Formerly named as OVERLAY) [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_drawer_header) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavdrawerheader/DrawerHeaderSideNavView.ui.xml)
+    - implements `HasWithHeader `- to enable `DRAWER_WITH_HEADER` 
+- Edge (RIGHT) Support [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_edge) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavedge/EdgeSideNavView.ui.xml)
+
 <h3>Version 2.0-rc4</h3>
 
 - MaterialSideNav
