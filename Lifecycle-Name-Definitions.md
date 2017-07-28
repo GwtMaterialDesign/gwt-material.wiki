@@ -27,3 +27,5 @@ Tear down the objects stored events, data, display components, etc. When destroy
 
 ## reinitialize
 Destroy and then setup again, retaining specific information appropriate to the objects function.
+
+> Might call destroy / build / initialize (Technical definition)
