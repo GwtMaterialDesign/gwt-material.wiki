@@ -3,11 +3,15 @@ Definitions for each lifecycle term:
 ## build
 Constructing an objects key features.
 
+> Build widget styles, structure and layouts. (Technical definition)
+
 ## setup
 Setting up an object for initial use.
 
 ## initialize
 Same as setup?
+
+> Initialize the Options to be setup inside the target widget (Technical definition)
 
 ## update
 Changes to an existing data-set or object, tasks related to these changes are invoked.
