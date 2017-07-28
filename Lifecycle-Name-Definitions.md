@@ -19,7 +19,7 @@ Full reload of the objects core function.
 Refreshing an objects display, ensures the display is in sync with the back end.
 
 ## destroy
-Tear down the objects stored events, data, display components, etc. When destroyed the object should fresh for a new setup.
+Tear down the objects stored events, data, display components, etc. When destroyed the object should be fresh for a new setup.
 
 ## reinitialize
 Destroy and then setup again, retaining specific information appropriate to the objects function.
