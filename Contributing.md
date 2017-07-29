@@ -35,8 +35,6 @@ LineWrapExample ex =
 Every file should have an Apache license header at the top underneath the package. A package statement and import statements should follow, each block separated by a blank line. Next is the class or interface declaration. In the Javadoc comments, describe what the class or interface does.
 
 ```java
-package ...
-
 /*
  * #%L
  * GwtMaterial
@@ -56,6 +54,7 @@ package ...
  * limitations under the License.
  * #L%
  */
+package ...
 
 import ...
 ```
