@@ -1,4 +1,5 @@
 <h3>Version 2.0-rc6</h3>
+
 - Added validate() to the base MaterialWidget and recursive validation. (Thanks @BenDol ).
 - Added HasValue on MaterialImage.
 - Added more helper methods to ViewPortHelper - isMobile(), isTablet() and isLaptop().
