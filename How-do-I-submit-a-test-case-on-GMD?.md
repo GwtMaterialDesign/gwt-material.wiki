@@ -33,3 +33,55 @@ Click [here](http://www.gwtproject.org/doc/latest/DevGuideTesting.html) for more
 
 - First POC has been implemented. Wait for any updates regarding the Best Test setup. https://github.com/GwtMaterialDesign/gwt-material-demo/pull/69
 
+## Simple Test Suite for GMD Widget
+1. Open Browser
+2. Navigate to gmd demo
+3. Click on Icon Search
+4. Open Search and Type DatePicker
+5. Click on the first DatePicker 
+
+### Selenium Source Code
+```java
+   @Test
+    public void testDatePicker() throws MalformedURLException {
+        String gmdUrl = "https://gwtmaterialdesign.github.io/gwt-material-demo/";
+
+        DesiredCapabilities caps = new DesiredCapabilities();
+        caps.setCapability("os", "OS X");
+        caps.setCapability("browser", "chrome");
+        caps.setCapability("browserstack.debug", "true");
+        caps.setCapability("resolution", "1920x1080");
+        caps.setCapability("build", "First build");
+
+        WebDriver driver = new RemoteWebDriver(new URL(URL), caps);
+        driver.manage().window().maximize();
+        driver.get("https://gwtmaterialdesign.github.io/gwt-material-demo/");
+
+        WebElement searchIcon = driver.findElement(By.cssSelector("header nav .nav-wrapper a:nth-child(3)"));
+        Assert.assertNotNull(searchIcon);
+        searchIcon.click();
+
+        WebElement searchInput = driver.findElement(By.cssSelector("header nav .nav-wrapper .input-field input[type=search]"));
+        Assert.assertNotNull(searchInput);
+        searchInput.sendKeys("Date Picker");
+        searchInput.sendKeys(Keys.ENTER);
+
+        Assert.assertEquals(driver.getCurrentUrl(), gmdUrl + "#pickers");
+
+        // DatePicker
+        WebElement datePicker = driver.findElement(By.cssSelector("main .code:nth-child(1) .input-field input"));
+        datePicker.click();
+
+        System.out.println(driver.getTitle());
+        driver.quit();
+    }
+```
+
+### Screenshots from Browserstack
+
+![date-picker-test](https://user-images.githubusercontent.com/3138071/29265580-294c7e1a-8114-11e7-8abd-f98a273c127f.gif)
+
+
+
+
+![date-picker-result](https://user-images.githubusercontent.com/3138071/29265585-2cc5ef4a-8114-11e7-8796-3ea5fa74fdc3.gif)
