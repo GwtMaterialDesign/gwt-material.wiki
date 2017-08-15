@@ -9,7 +9,13 @@ On the other hand, we are using [BrowserStack Automate](https://www.browserstack
 
 - Step 1 - Go to respective test [directory](https://github.com/GwtMaterialDesign/gwt-material/tree/master/gwt-material/src/test/java/gwt/material/design/client). Below are other project test [directories](https://github.com/GwtMaterialDesign/gwt-material/wiki/How-do-I-submit-a-test-case-on-GMD%3F/_edit#resources)
 
-- Step 2 - Drill to any kind of widget you want to add / update a test case (For e.g [MaterialFabTest](https://github.com/GwtMaterialDesign/gwt-material/blob/master/gwt-material/src/test/java/gwt/material/design/client/ui/MaterialFABTest.java))
+- Step 2 - Go to any kind of widget you want to add / update a test case (For e.g [MaterialFabTest](https://github.com/GwtMaterialDesign/gwt-material/blob/master/gwt-material/src/test/java/gwt/material/design/client/ui/MaterialFABTest.java))
+
+- Step 3 - Adding new test method requires to be called inside the ```init()``` method see for [checkStructure](https://github.com/GwtMaterialDesign/gwt-material/blob/master/gwt-material/src/test/java/gwt/material/design/client/ui/MaterialFABTest.java#L39) as for example.
+
+- Step 4 - After that, you can now your test suite by going to [GwtMaterialTestComponent::testFab()]() and click the little refresh icon.
+
+<img src="http://i.imgur.com/9gYgnau.png" />
 
 Click [here](http://www.gwtproject.org/doc/latest/DevGuideTesting.html) for more information on GWT Testing.
 
