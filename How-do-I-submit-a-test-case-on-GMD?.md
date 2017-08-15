@@ -1,14 +1,15 @@
 ### Introduction (Ongoing)
 
-Creating Test Cases are very important to GMD Projects to ensure the quality of our Material Design widget's API, not only it's behavioral aspect but also the layout / structure of it. We used the default GWT Test which is the integration of [JUnit Testing Framework](http://www.gwtproject.org/doc/latest/tutorial/JUnit.html) which is Open Source.
+Creating Test Cases are very important to GMD Projects to ensure the quality of our Material Design widget's API, not only it's behavioral aspect but also the layout / structure of it. We used the default GWT Test which is the integration of [JUnit Testing Framework](http://www.gwtproject.org/doc/latest/tutorial/JUnit.html) and it's an Open Source project.
 
 On the other hand, we are using [BrowserStack Automate](https://www.browserstack.com/automate) to easily create a StoryBoard of your GMD Application for Testing on different Browser / Platform - using Selenium Test.
 
 ### Widget Testing Guide (JUnit Framework)
 - On this guide, you will learn how to contribute a simple test case of each Widget API. Let's focus first on how you will create new Test Case.
 
-Step 1
-- Go to respective test [directory]((https://github.com/GwtMaterialDesign/gwt-material/tree/master/gwt-material/src/test/java/gwt/material/design/client))
+- Step 1 - Go to respective test [directory](https://github.com/GwtMaterialDesign/gwt-material/tree/master/gwt-material/src/test/java/gwt/material/design/client). Below are other project test [directories](https://github.com/GwtMaterialDesign/gwt-material/wiki/How-do-I-submit-a-test-case-on-GMD%3F/_edit#resources)
+
+- Step 2 - Drill to any kind of widget you want to add / update a test case (For e.g [MaterialFabTest](https://github.com/GwtMaterialDesign/gwt-material/blob/master/gwt-material/src/test/java/gwt/material/design/client/ui/MaterialFABTest.java))
 
 Click [here](http://www.gwtproject.org/doc/latest/DevGuideTesting.html) for more information on GWT Testing.
 
