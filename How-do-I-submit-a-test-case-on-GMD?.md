@@ -29,4 +29,7 @@ Click [here](http://www.gwtproject.org/doc/latest/DevGuideTesting.html) for more
 
 
 ### App Test (Selenium Framework)
-// TODO Complete this
+- [BrowserStack Automate](https://www.browserstack.com/automate) - will provide you an instant automated testing on desktop browsers, real iOS and Android devices. Say goodbye to your internal Selenium grid.
+
+- First POC has been implemented. Wait for any updates regarding the Best Test setup. https://github.com/GwtMaterialDesign/gwt-material-demo/pull/69
+
