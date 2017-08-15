@@ -1,4 +1,4 @@
-### Introduction (Ongoing)
+### Introduction
 
 Creating Test Cases are very important to GMD Projects to ensure the quality of our Material Design widget's API, not only it's behavioral aspect but also the layout / structure of it. We used the default GWT Test which is the integration of [JUnit Testing Framework](http://www.gwtproject.org/doc/latest/tutorial/JUnit.html) and it's an Open Source project.
 
