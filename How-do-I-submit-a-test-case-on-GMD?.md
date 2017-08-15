@@ -33,14 +33,14 @@ Click [here](http://www.gwtproject.org/doc/latest/DevGuideTesting.html) for more
 
 - First POC has been implemented. Wait for any updates regarding the Best Test setup. https://github.com/GwtMaterialDesign/gwt-material-demo/pull/69
 
-## Simple Test Suite for GMD Widget
+#### Simple Test Suite for GMD Widget
 1. Open Browser
 2. Navigate to gmd demo
 3. Click on Icon Search
 4. Open Search and Type DatePicker
 5. Click on the first DatePicker 
 
-### Selenium Source Code
+#### Selenium Source Code
 ```java
    @Test
     public void testDatePicker() throws MalformedURLException {
@@ -77,7 +77,7 @@ Click [here](http://www.gwtproject.org/doc/latest/DevGuideTesting.html) for more
     }
 ```
 
-### Screenshots from Browserstack
+#### Screenshots from Browserstack
 
 ![date-picker-test](https://user-images.githubusercontent.com/3138071/29265580-294c7e1a-8114-11e7-8abd-f98a273c127f.gif)
 
