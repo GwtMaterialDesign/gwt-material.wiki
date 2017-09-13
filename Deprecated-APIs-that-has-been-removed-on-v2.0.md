@@ -1,5 +1,3 @@
-# Deprecated APIs that has been  removed v2.0:
-
 ## BaseCheckBox 
 - setChecked(boolean checked).
 - replaceInputElement(Element elem) 
