@@ -1,3 +1,72 @@
+<h3>Version 2.0-rc7</h3>
+
+#### Reworked Test Framework
+
+| Project | Number of Tests |
+| --- | --- | 
+| gwt-material | 1545 |
+| gwt-material-addins | 1048 |
+| gwt-material-table | 100 |
+| **Total Unit Tests** | **2693** |
+
+
+#### Reworked Widget Loading mechanism.
+- completely removed build / initialize / reinitialize methods.
+- added JsLoader Interface to delegate the load, unload and reload methods.
+
+#### Added missing apis
+| Component | New API |
+| --- | --- |
+| MaterialWidget | setBorder(String), setBorderTop(int), setBorderLeft(int), setBorderRight(int), setBorderBottom(int), setBorderRadius(String) |
+|  | setMinWidth(String), setMaxWidth(String), setMinHeight(String), setMaxHeight(String) |
+|  | setTransform(String), setTransformOrigin(String), setTransformStyle(String), setPerspective(String), setPerspectiveOrigin(String), setBackfaceVisibility(String) |
+| | getLayoutPosition() ``` (String) ``` |
+| MaterialPanel | setContainerEnabled(boolean) |
+| HasIcon | getIconColor() ``` (Color) ``` |
+| MaterialModal | getOpacity() ```(double)``` |
+| ProgressMixin | getProgress()  ``` (MaterialProgress) ``` |
+| EnabledMixin | setPropagateToChildren(boolean) |
+
+#### Remove deprecated api's
+
+| Component | Deprecated Method | Replacement |
+| --- | --- | --- |
+| MaterialLoader | ~~showLoading()~~ | loading() |
+| MaterialLoader | ~~showProgress()~~ | progress() |
+| MaterialCheckBox | ~~setChecked(boolean)~~ | setValue(boolean) | 
+| BaseWidget | ~~ComplexWidget~~ | MaterialWidget |
+| ViewPort | ~~ViewPortHelper~~ | ViewPort |
+| Animation | ~~MaterialAnimator~~ | MaterialAnimation | 
+| MaterialCard | ~~setAxis(Axis)~~ , ~~getAxis()~~ | setOrientation(Orientation), getOrientation() |
+| MaterialSideNav | ~~applyType()~~ | setup() |
+| MaterialDatePicker | ~~clearValues()~~ | clear() |
+
+#### Bug Fixes
+- #662, #664, #695, #683, #705 
+- Fix the setValue for MaterialImage
+- Fix UiBinder issue with MaterialPreLoader#setSize
+- Fixes on MaterialWidget mixins.
+
+#### Enhancements
+- Improvements on ``` EnabledMixin ``` ,  ``` ReadOnlyMixin ```.
+- Standardized widgets to extend ``` AbstractValueWidget ``` if necessary.
+- Rework the Initial ``` ViewPort ``` detection builder (Added ``` Resolution ``` - Boundary interface for providing your own WidthBoundary).
+- ``` HandlerRegistry ``` - smart registration of event handlers.
+- Added ``` StylePropertyMixin ``` for better handling of styles.
+- Added ``` Color.clearStyles ``` to clear an objects color styles.
+- Lazy load all component mixins.
+- Refactor all code formats to follow GMD Code Standard.
+- Block out CSS Test messages during surefire tests.
+- Added ``` setValue(V value, boolean fireEvents, boolean reload) ```
+- Ability to share test packages to other GMD Projects i.e addins.
+- Enhanced the creation of ```JsOptions``` by default.
+- Major clean up ```overridecss```, commenting each gmd components override styles.
+
+>  Thanks to @BenDol  and other contributors of this project.
+
+
+***
+
 <h3>Version 2.0-rc6</h3>
 
 - Added validate() to the base MaterialWidget and recursive validation. (Thanks @BenDol ).
@@ -23,6 +92,9 @@ MyJQueryProvider extends JQueryProvider.
 
 Bug Fixes:
 - #635, #637
+
+
+***
 
 <h3>Version 2.0-rc5</h3>
 
@@ -110,6 +182,9 @@ Different Patterns:
     - implements `HasWithHeader `- to enable `DRAWER_WITH_HEADER` 
 - Edge (RIGHT) Support [Demo](https://gwtmaterialdesign.github.io/gwt-material-patterns/snapshot/#sidenav_edge) - [Source](https://github.com/GwtMaterialDesign/gwt-material-patterns/blob/release_2.0/src/main/java/com/github/gwtmaterialdesign/client/application/sidenavedge/EdgeSideNavView.ui.xml)
 
+
+***
+
 <h3>Version 2.0-rc4</h3>
 
 - MaterialSideNav
@@ -128,6 +203,9 @@ Different Patterns:
    - Added setActive(boolean) to set the label style active (Good for placeholder + label combination)
 - Fixed issues with Materialize loading multiple times.
 - Bug Fixes for #494, #523, #527, #528, #529, #534, #538, #539, #546, #552, #555, #556, #558, #563, #559, #568, #569, #557
+
+
+***
 
 <h3>Version 2.0-rc3</h3>
 > Thanks @BenDol  and other contributors 
@@ -149,6 +227,9 @@ Different Patterns:
 - Added a base ``` TextWidget ```
 - Fix for the chrome autofill in all text fields.
 - Major fixes with JQuery race loading (for addins particularly).
+
+
+***
 
 <h3>Version 2.0-rc2</h3>
 
@@ -236,6 +317,9 @@ Different Patterns:
 - ValueBox
   - Allow access to getValueBoxBase() - ValueBoxBase
 
+
+***
+
 <h3>Version 1.6.0</h3>
 - Bug [Fixes](https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.6.0)
 
@@ -258,9 +342,15 @@ Different Patterns:
 - MaterialDatePicker and TimePicker
 	- Added icon support
 
+
+***
+
 <h3>Version 1.5.3</h3>
 - Emergency release for gwt-material 1.5.3 only 
  - Fixed MaterialSwitch major bug
+
+
+***
 
 <h3>Version 1.5.2</h3>
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.2">Fixes</a>
@@ -277,6 +367,9 @@ Different Patterns:
  - Added ```insert()``` method.
 - Switch
  - Added ```setOnLabel``` and ```setOffLabel``` for adding labels on switch component.
+
+
+***
 
 <h3>Version 1.5.1</h3>
 - Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.5.1">Fixes</a>
@@ -307,6 +400,9 @@ Different Patterns:
     - ```setShowOnAttach(boolean) ``` - Show the menu upon attachment, this isn't always required.
 - Added BrowserStack as project's testing platform
 
+
+***
+
 <h3>Version 1.5.0</h3>
 - Bug [fixes](https://github.com/GwtMaterialDesign/gwt-material/issues?page=1&q=is%3Aissue+is%3Aclosed+milestone%3A1.5)
 - Refactoring of Checkbox
@@ -333,6 +429,9 @@ Different Patterns:
 - Added truncate mixin to add ellipsis when the text is very long.
 - Use 2.7.0 CheckBox code.
 
+
+***
+
 <h3>Version 1.4.1</h3>
 <ul>
 <li>Bug <a href="https://github.com/GwtMaterialDesign/gwt-material/issues?q=is%3Aissue+is%3Aclosed+milestone%3A1.4.1">Fixes</a> of version 1.4.0</li>
@@ -343,6 +442,8 @@ Different Patterns:
 <li>Tabs support for icons</li>
 </ul>
 
+
+***
 
 
 <h3>Version 1.4.0</h3>
@@ -364,6 +465,9 @@ Different Patterns:
 </a>
 </ul>
 
+
+***
+
 <h3>Version 1.3.3</h3>
 <ul>
  <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!dialogs" >Toast with Action and Toast with Rounded Style </a></li>
@@ -382,6 +486,9 @@ Different Patterns:
  <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!templates">Material Design Templates</a></li>
 </ul>
 
+
+***
+
 <h3>Version 1.3.2</h3>
 <ul>
  <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!theme" >GWT Material Themes</a></li>
@@ -395,10 +502,18 @@ Different Patterns:
  <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!scrollspy">Scroll Spy</li></li>
  <li><a href="http://gwtmaterialdesign.github.io/gwt-material-demo/#!badges">Material Badge Update</li></li>
 </ul>
+
+
+***
+
 <h3>Version 1.3.1</h3>
 <ul>
  <li>Many bug fixes provided. <a href='https://github.com/GwtMaterialDesign/gwt-material/releases/tag/gwt-material-1.3.1'>See release notes</a></li>
 </ul>
+
+
+***
+
 <h3>Version 1.3</h3>
 <ul>
 <li>GWT Material Official Maven Release</li>
@@ -421,6 +536,9 @@ Different Patterns:
 <img src="http://gwt-material-demo.herokuapp.com/bin/weather.gif" width="200px"/>
 <img src="http://gwt-material.appspot.com/bin/parallax.gif" width="200px"/>
 
+
+***
+
 <h3>Version 1.2</h3>
 <ul>
 <li>Integrate GWT Material to Phonegap</li>
@@ -435,6 +553,9 @@ Different Patterns:
  - Switches
 <li>Adding Roboto Fonts by default</li>
 </ul>
+
+
+***
 
 <h3>Version 1.0 </h3>
 <ul>
