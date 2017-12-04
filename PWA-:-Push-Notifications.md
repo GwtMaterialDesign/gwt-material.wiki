@@ -6,7 +6,7 @@ Some links for Basic Introduction of Service Worker can be found [here](https://
 
 # Guidelines
 
-### First : Setting Up your AppServiceWorkerManager that extends DefaultServiceWorkerManager
+### 1. Setting Up your AppServiceWorkerManager that extends DefaultServiceWorkerManager
 
 In your ` ServiceWorkerManager#onRegistered ` lifecycle setup your ` PushNotificationManager ` that accepts your ` ServiceWorkerRegistration `. Load the `PushNotificationManager` and will detect if the user subscription was already subscribed or not.
 ``` java
@@ -74,7 +74,7 @@ This method will automatically unsubscribe the user from the PushNotification su
 ```
 
 
-### Second : Adding web-push api to our pom.xml
+### 2. Adding web-push api to our pom.xml
 
 For more details about the web-push api see [here](https://github.com/web-push-libs/webpush-java). Also refer to that doc on how we will generate our `VAPID (Voluntary Application Server Identification)` Keys.
 ``` xml
@@ -87,7 +87,7 @@ For more details about the web-push api see [here](https://github.com/web-push-l
 ```
 
 
-### Third : Create our WebPushImpl
+### 3. Create our WebPushImpl
 Here we will need our custom implementation of the Web-Push api to send our Notification using ` pushService.send(notification) `. Also note that Notification needs our subscription params : endpoint, auth and key variables.
 ``` java
 public class WebPushImpl {
@@ -110,7 +110,7 @@ public class WebPushImpl {
 
 ```
 
-### Fourth : Create and RPC Service to wire the WebPushImpl.
+### 4. Create and RPC Service to wire the WebPushImpl.
 
 This will notify all the users that had subscribed already to our `List<Subscription>` objects.
 ``` java
@@ -146,7 +146,7 @@ As a return object on our push service we will need it to return `byte[]` for se
     }
 ```
 
-### Fifth : Final Step is to add push event listener to our service worker.
+### 5. Final Step is to add push event listener to our service worker.
 
 So in here we listen any Push events thrown by our server and parsed the data as a JSON Object and display as a notification.
 ``` java
@@ -179,7 +179,3 @@ self.addEventListener('notificationclick', function(event) {
     );
 });
 ```
-
-
-### Working demo
-Ongoing
