@@ -81,7 +81,7 @@ TODO - complete this
 ## Updating your Fork
 First make sure you have an upstream remote:
 ```
-git remote add https://github.com/GwtMaterialDesign/gwt-material.git upstream
+git remote add upstream https://github.com/GwtMaterialDesign/gwt-material.git
 ```
 
 Next, fetch from the upstream remote:
