@@ -26,6 +26,7 @@
 | MaterialModal | getOpacity() ```(double)``` |
 | ProgressMixin | getProgress()  ``` (MaterialProgress) ``` |
 | EnabledMixin | setPropagateToChildren(boolean) |
+| MaterialDatePicker | setYearsToDisplay```(int yearsToDisplay) ``` |
 
 #### Remove deprecated api's
 
