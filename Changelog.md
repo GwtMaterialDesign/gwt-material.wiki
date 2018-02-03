@@ -1,3 +1,13 @@
+<h3>Version 2.0.1</h3>
+
+- Bug Fixes #740, #737, #741, #751, #754, #756, #764, #749
+- Merged PR #757
+
+<h3>Version 2.0</h3>
+
+- Bug Fixes : #708 , #716 , #718 , #719 , #720 , #726 , #728 , #725 , #722 , #723 , #724.
+- Upgrade GWT Version to 2.8.2
+
 <h3>Version 2.0-rc7</h3>
 
 #### Reworked Test Framework
