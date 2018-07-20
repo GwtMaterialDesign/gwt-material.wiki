@@ -17,6 +17,14 @@
 - #304 - DragAndDrop - ignoreFrom() with multiple elements
 - #306 - Masonry - remove() does not unset widget parent
 - #311 - Autocomplete "break;" is missed between line 273 and 274 this 
+- #720 - MaterialCollectionItem prevents clicking on materialLink 
+- #719 - MaterialCollapsibleItem.setActive(boolean) not working 
+- #662 - MaterialCollapsible expandable type broken 
+- #665 - MaterialDropdown - Disabled item still fires the handler 
+
+## Other Fixes
+- Fixed autofill issue
+- Fix the setValue for MaterialImage.
 
 #### Cross Browser Tests
 - IE11+, Safari9+, Firefox39+, Android:Chrome, Android:Samsung, IOS:Safari, IOS:Chrome 
@@ -24,15 +32,18 @@
 #### Pull Requests
 - #753 - ValueBox now has a new attribute called returnBlankAsNull
 
-#### Refactors
-- Rename Modal -> Dialog
-
-
 #### Global Features
 - Progressive Web Apps
   - Installable - Using Web App Manifest - on mobile you can install it natively
   - Service Worker
   - Network Status Manager - to detect online / offline support
+   - Meta Theme Color - [Reference](https://developers.google.com/web/updates/2014/11/Support-for-theme-color-in-Chrome-39-for-Android)
+
+- Refactors and Additions
+   - Rework the status text design (HasStatusText, HasErrorText, HasSuccessfulText)
+   - Add DirtyFieldMixin and ResetFieldMixin.
+   - Support HandlerRegistration to ViewPort.
+   - Added setFilterStyle and getFilterStyle attribute for MaterialWidget. 
 
 - Performance Improvements
   - Separate Minified and Debug Resources for performance wise. ViewPort	
@@ -43,28 +54,6 @@
   - Ability to apply smooth scrolling to target widget and provides a smart scrolling offset Position.
 - Charts 
   - Core Amchart library
-- Frozen DataTable
-- Addins (NEW)
-  - Carousel
-  - CircularProgress 
-  - CountUp
-  - Image Cropper
-  - Input Mask
-  - LiveStamp
-  - SignaturePad
-  - WebpImage
-- Incubator Widgets (Beta Widgets)
-  - Alert
-  - Async
-  - Language Selector
-  - Loading State
-  - Progress LinedBar
-  - Google
-    - Recaptcha
-    - Address Lookup
-  - Inline Search
-  - Timer (Infinite)
-  - Toggle
 
 #### Widget Features
 - Toast
@@ -72,8 +61,17 @@
 - Widget
   - Support for autoValidate , calls whenever we fire the value change event.
   - Added a translationKey setter / getter.
+- Dialog (formerly known as Modal)
+  - Refactor Modal to Dialog
+  - Added a utility method called ` isOpen() `
+  - Proper open event firing for MaterialDialog, guaranteed to be open now.
+- Tooltip
+  - Added a utility method to customized tootlip component.
+- Loader
+  - Add getters for progress and preLoader.
 - SideNav 
   - Supports autoHideOnResize see #785 
+  - Added overlay feature on MaterialSideNavMini
 
 <h3>Version 2.0.1</h3>
 
