@@ -7,7 +7,7 @@
 ![](https://i.imgur.com/JYlKuz9.png)
 
 #### Step 3
- - Then once you run the application it will open a separate Chrome Window Default behavior
+ - Then once you run the application it will open a separate Chrome Remote Debugging Window
 
 #### Step 4 (Optional)
  - The above steps will just allow you to debug in a single browser window (With no bookmark etc.) which states [here](https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000781870/comments/115000638530)
