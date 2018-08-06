@@ -16,6 +16,10 @@
 
 ![](https://i.imgur.com/pZzMjxK.png)
 
+### Step 5
+ - Now you can start adding breakpoints and debug your GWT Applications.
+![](https://i.imgur.com/zkXWHtf.png)
+
 ### Related bugs from previous IntelijIDEA Version starting 2017.X
 - https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000715304-Problem-with-Chrome-plugin-and-CORS
 
