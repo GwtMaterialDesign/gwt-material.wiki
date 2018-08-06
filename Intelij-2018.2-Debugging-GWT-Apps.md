@@ -13,8 +13,13 @@
  - The above steps will just allow you to debug in a single browser window (With no bookmark etc.) which states [here](https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000781870/comments/115000638530)
  - In order to debug it on any current Chrome Browser Window you must download the [Live Edit](https://www.jetbrains.com/help/webstorm/2017.3/live-edit-in-html-css-and-javascript.html) plugin then the 
    [JetBrains Chrome Extension](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji) and enable it.
+ - Once Live Edit was downloaded please check ` On Changes in `.
+ ![](https://i.imgur.com/2HhsQx5.png)
+
+ - See an example view
 
 ![](https://i.imgur.com/pZzMjxK.png)
+
 
 ### Step 5
  - Now you can start adding breakpoints and debug your GWT Applications.
