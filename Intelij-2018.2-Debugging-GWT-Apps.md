@@ -14,6 +14,8 @@
  - In order to debug it on any current Chrome Browser Window you must download the [Live Edit](https://www.jetbrains.com/help/webstorm/2017.3/live-edit-in-html-css-and-javascript.html) plugin then the 
    [JetBrains Chrome Extension](https://chrome.google.com/webstore/detail/jetbrains-ide-support/hmhgeddbohgjknpmjagkdomcpobmllji) and enable it.
 
+![](https://i.imgur.com/pZzMjxK.png)
+
 ### Related bugs from previous IntelijIDEA Version starting 2017.X
 - https://intellij-support.jetbrains.com/hc/en-us/community/posts/115000715304-Problem-with-Chrome-plugin-and-CORS
 
