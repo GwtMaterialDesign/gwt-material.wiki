@@ -2,9 +2,14 @@
 
 #### Step 1
  - Update or Download the latest 2018.2 Intelij IDEA 
+
 #### Step 2
- - Create a GWT Run Configuration and tick ` With Javascript debugger ` and run the application.
+ - Create a GWT Run Configuration and tick ` With Javascript debugger `
 ![](https://i.imgur.com/JYlKuz9.png)
+
+#### Step 3 
+ - Add mapping(s) between your local files and remote URLs. Therefore choose the local path of your (top level) package in the section named 'Remote URLs of local files (optional):' and map it to the related URL of the code server.
+Say you have the local path src/main/java/gwt/material/design/client and your GWT module has the short name gwt-material. Then the remote URL would be http://127.0.0.1:9876/sourcemaps/gwt-material/gwt/material/design/client.
 
 #### Step 3
  - Then once you run the application it will open a separate Chrome Remote Debugging Window
