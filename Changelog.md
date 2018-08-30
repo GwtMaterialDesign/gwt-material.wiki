@@ -1,3 +1,10 @@
+<h3>Version 2.1.1</h3>
+
+### Fixed Bugs
+- #869 - MaterialCollapsible Issue programtically setting more than one active
+- #867 - Problem CustomTheme
+- #859 - Mobile - Sidenav is not closeable on demo
+
 <h3>Version 2.1</h3>
 
 #### Fixed Bugs
