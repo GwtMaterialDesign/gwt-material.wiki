@@ -55,3 +55,10 @@
 }
 ```
 
+### 7. Minimized Data usage for Data Saver users
+#### Use the Network Information API
+```javascript
+navigator.connection.saveData; // true
+navigator.connection.effectiveType; // 4g
+```
+
