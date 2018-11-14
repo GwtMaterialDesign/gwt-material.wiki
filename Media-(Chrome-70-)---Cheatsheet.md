@@ -29,3 +29,30 @@ function onPipWindowResize(event) {
 	console.log('Window size changed to ${pipWindow.width}x${pipWindow.height}')
 }
 ```
+
+#### Enabling / Disabling toggle button for PIP
+```javascript
+if ('pictureInPictureEnabled' in document) {
+	// Set button ability depending on whether Picture-in-Picture can be used.
+	setPipButton()
+	video.addEventListener('loadedmetadata', setPipButton)
+	video.addEventListener('emptied', setPipButton)
+} else {
+	// Hide button if Picture-in-Picture is not supported.
+	togglePipButton.hidden = true
+}
+
+function setPipButton() {
+	togglePipButton.disabled = !document.pictureInPictureEnabled ||
+							   video.disablePictureInPicture ||
+							   (video.readyState == 0)
+}
+```
+ 
+### Media Streaming
+```javascript
+video.srcObject = await navigator.mediaDevices.getUserMedia({video:true})
+
+// On button click
+await video.requestPictureInPicture()
+```
