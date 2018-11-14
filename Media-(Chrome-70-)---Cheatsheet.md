@@ -56,3 +56,8 @@ video.srcObject = await navigator.mediaDevices.getUserMedia({video:true})
 // On button click
 await video.requestPictureInPicture()
 ```
+
+### PiP is perfect for
+- Multi-tasking
+- Record Desktop with Camera
+- Always on top media center
