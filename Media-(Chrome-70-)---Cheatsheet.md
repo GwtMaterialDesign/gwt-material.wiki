@@ -61,3 +61,26 @@ await video.requestPictureInPicture()
 - Multi-tasking
 - Record Desktop with Camera
 - Always on top media center
+
+
+### AV1 
+- Video Codec 
+- Open Source
+- Deploy Widely
+```javascript
+if (MediaSource.isTypeSupported('video/mp4; codecs=av01.0.05M.08')) {
+  // Play AV1 Video
+}
+```
+
+```javascript
+const sourceBuffer = myMediaSource.addSourceBuffer('video/webm; codecs="vp09.00.10.08')
+sourceBuffer.appendBuffer(someWebmVP9Data)
+
+// Later on..
+if ('changeType' in sourceBuffer) {
+	// Change source buffer type and append new data.
+	sourceBuffer.changeType('video/mp4; codecs=av01.0.05M.08')
+	sourceBuffer.appendBuffer(someMp4Av1Data)
+}
+```
