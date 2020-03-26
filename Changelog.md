@@ -1,9 +1,59 @@
-<h3>Version 2.1.1</h3>
+<h3>Version 2.3.0</h3>
+
+* Dark Mode Support
+* Added shadow pulse update
+* Feature added HasStatusDisplayType#setStatusDisplayPosition(Position)
+* Standardized Service Worker
+* Added Zoom Feature on MaterialWidget and Added testcase.
+* ScrollHelper#extractOffsetPosition changed from protected to public
+* Set Default Type of Checkbox to FILLED.
+* Fixed SideNavigation from keeping adding DragTarget every time we call load().
+* ViewPort Enhancement : Added a DefaultViewPortResizeHandler to include optimization by default.
+* Added InputChangeHandler to MaterialRange
+* Added ToggleReadOnlyEvent
+* Updates on GMD Loader to support bluring option
+* MaterialValueBox - Paste Event integration
+* ValueBoxBase added select method.
+* Range Slider - added focust assist
+* Fixing IE Inconsistent event handling on Value Change vs. Input event
+* Dialog - fix overlay style upon opening and unloading.
+* Added Video widget.
+
+<h3>Version 2.2</h3>
+
+* New Button Type Ghost
+* OverlayStyle support for SideNav and Dialog
+* MaterialWidget support setCursor()
+* StatusDisplayType support for Input Fields (HoverableStatus)
+* Mandaory or Required Field support for InputFields
+* Deprecated Methods / API's
+* AbstractValueWidget#setAutoValidate()
+* MaterialSideNav#show and #hide replace to open / close (Naming standard)
+* Merged overridecss.css and materialize.css into single file
+* Refer to new SASS Based theming on GMD Themes for 2.2-rc1 updat
+* Support for custom icon on external icon provider (i.e Font Awesome)
+* MaterialIcon#setCustomIconType("fas_envelope")
+* ThemeManager support for all widgets
+* Density Support for SideNav
+* MateralImage#setAlt() for accessibility
+* Deprecate setOld(Boolean) to setNativeBrowserStyle(Boolean) for using Browser based widget design
+* ScrollHelper support for Horizontal and Vertical scrollbar support.
+* MaterialWidget#setValignWrapper() support for easily align child elements vertically
+* AbstractValueWidget#setAutocomplete(Boolean) support to enable / disable browser's field autocomplete
+* MaterialDropdown support for generic Type params
+* MaterialDatePicker temporary workaround for Chrome 73 (See https://bugs.chromium.org/p/chromium/issues/detail?id=941910)
+* MaterialWidget#setWordBreak() support
 
 ### Fixed Bugs
-- #869 - MaterialCollapsible Issue programtically setting more than one active
-- #867 - Problem CustomTheme
-- #859 - Mobile - Sidenav is not closeable on demo
+#914, #911, #910, #908, #905, #903, #901, #899, #897
+
+
+<h3>Version 2.1.1</h3>
+
+### Fixed Bugs 
+* #869 - MaterialCollapsible Issue programtically setting more than one active
+* #867 - Problem CustomTheme
+* #859 - Mobile - Sidenav is not closeable on demo
 
 <h3>Version 2.1</h3>
 
