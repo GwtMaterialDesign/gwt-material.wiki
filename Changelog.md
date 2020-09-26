@@ -1,3 +1,10 @@
+<h3>Version 2.4.1</h3>
+
+**Bug Fixes**
+
+* #982, #986, #981 (Thanks @Medo42 for the PR)
+* Search optimization on key down / up event (Thanks @happyhua for the PR)
+
 <h3>Version 2.4.0</h3>
 
 **Major Updates**
