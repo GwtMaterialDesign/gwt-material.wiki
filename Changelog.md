@@ -1,3 +1,10 @@
+<h3>Version 2.4.2</h3>
+
+**Security Fixes**
+
+* Fixed security for XSS Vulnerability
+* Bump junit from 4.12 to 4.13.1
+
 <h3>Version 2.4.1</h3>
 
 **Bug Fixes**
