@@ -36,6 +36,12 @@ Autocomplete - Use valuebox.setAutocomplete(ON | OFF | NEW_PASSWORD) instead of 
 - Fixed Pointer events Css style.
 - Fixed #926, #960, #961, #973
 
+<h3>Version 2.3.2</h3>
+
+**Security Fixes**
+
+* Fixed security for XSS Vulnerability
+* Bump junit from 4.12 to 4.13.1
 
 <h3>Version 2.3.0</h3>
 
